@@ -23,7 +23,7 @@ const app = express();
 
 // ✅ CORS CONFIG (FINAL FIX)
 const allowedOrigins = [
-  "https://hareetechhr.onrender.com",
+  "https://hrmsone.onrender.com",
   "http://localhost:5173",
   "http://localhost:5174",
   "https://superadmin-k9k7.onrender.com",
